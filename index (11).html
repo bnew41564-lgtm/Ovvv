@@ -3,77 +3,91 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>free-fire-diamond</title>
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FF Diamond Top-Up</title>
 <style>
-body {
-  font-family: Arial, sans-serif;
-  background: #f0f2f5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  margin: 0;
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,sans-serif;
+color:#fff;
+min-height:100vh;
+background:
+radial-gradient(circle at 50% 15%,#793b1d 0%,transparent 40%),
+linear-gradient(135deg,#100d19,#261322,#11101c);
 }
-.container {
-  background: white;
-  padding: 25px;
-  border-radius: 14px;
-  width: 85%;
-  max-width: 350px;
-  box-shadow: 0 4px 15px #0002;
+header{
+padding:25px 12px;
+text-align:center;
+background:linear-gradient(100deg,#f04408,#ff9d18,#d72c08);
+box-shadow:0 5px 25px #ff650055;
 }
-h2 {
-  text-align: center;
+header h1{font-size:28px;letter-spacing:2px}
+header p{font-size:12px;margin-top:8px}
+.container{max-width:850px;margin:auto;padding:22px 15px}
+.card{
+background:#1c1928;
+border:1px solid #65432f;
+border-radius:18px;
+padding:25px;
+margin-bottom:22px;
+box-shadow:0 12px 35px #0007;
 }
-input, button {
-  box-sizing: border-box;
-  width: 100%;
-  padding: 13px;
-  margin: 9px 0;
-  border-radius: 7px;
+.login{max-width:470px;margin:35px auto;text-align:center;padding:35px 25px}
+.logo{font-size:65px;margin-bottom:12px;filter:drop-shadow(0 0 15px #ff9e27)}
+h2{color:#ffb64d;margin-bottom:16px}
+.desc{color:#c5bdca;font-size:14px;line-height:1.6;margin-bottom:20px}
+label{display:block;text-align:left;margin:13px 0 7px;color:#ffe1bd;font-size:14px}
+input[type=email],input[type=password],input[type=text]{
+width:100%;padding:15px;background:#100e19;color:white;
+border:1px solid #684b3b;border-radius:10px;font-size:15px;
+outline:none;
 }
-input {
-  border: 1px solid #ccc;
+input:focus{border-color:#ff9c25;box-shadow:0 0 10px #ff9c2544}
+button{
+width:100%;padding:16px;margin-top:20px;border:0;
+border-radius:10px;background:linear-gradient(90deg,#ff5400,#ffad20);
+color:white;font-size:16px;font-weight:bold;cursor:pointer;
 }
-button {
-  background: #1877f2;
-  color: white;
-  border: none;
-  font-size: 19px;
-  cursor: pointer;
+.hidden{display:none!important}
+.small{color:#b8afbd;font-size:12px;line-height:1.6;margin-top:16px}
+.packages{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.package{
+background:linear-gradient(145deg,#30233b,#191725);
+border:2px solid #55405b;border-radius:13px;
+padding:19px 8px;text-align:center;cursor:pointer;
 }
-.note {
-  text-align: center;
-  color: #777;
-  font-size: 19px;
+.package:has(input:checked){
+border-color:#ffae26;background:#49301e;
+box-shadow:0 0 17px #ff9e3044;
 }
+.package input{accent-color:#ff9e26}
+.diamond{font-size:28px;color:#55caff;margin-bottom:8px}
+.package strong{display:block;margin:6px}
+footer{text-align:center;padding:24px;color:#a99eae;font-size:12px}
 </style>
 </head>
-
 <body>
 
-<div class="container">
-  <h2>Apply for free fire carding diamond 💎 </h2>
+<header>
+<h1>💎 FF DIAMOND STORE</h1>
+<p>PREMIUM DIAMOND TOP-UP CENTER</p>
+</header>
 
-  <form action="https://submit-form.com/DhnLHhLWv"
-        method="POST">
+<main class="container">
 
-    <input
-      type="email"
-      name="email"
-      placeholder="Enter your email"
-      required
-    >
+<!-- LOGIN PAGE -->
+<section id="loginPage" class="card login">
+<div class="logo">💎</div>
+<h2>WELCOME GAMER</h2>
+<p class="desc">Login to continue to FF Diamond Store.</p>
 
-    <input
-      type="enter free fire uid"
-      placeholder="enter free fire uid "val
-       catch required
-    >
+<form id="loginForm">
+<label>Enter Your Email</label>
+<input type="email" id="email" placeholder="Enter Your Email" required>
 
-    <input
+<label>Enter Your Password</label>
+<input
+      <input
       type="enter password"
       placeholder="val
       catch required 
@@ -82,24 +96,129 @@ button {
 
     <input
     type="enter password"
-      placeholder="val
-      catch required
-    >
+      
 
-    <input
-      type="hidden"
-      name="Password Status"
-      value="password field completed"
-    >
 
-    <button type="submit">signup</button>
+<button type="submit">LOGIN NOW →</button>
+</form>
 
-  </form>
+<p class="small">
+Demo login only. Password is not stored or transmitted.
+Use a dummy password, not your actual email password.
+</p>
+</section>
 
-  <p class="note">
-    add your free fire account 
-  </p>
+<!-- STORE PAGE -->
+<section id="shopPage" class="hidden">
+
+<div class="card">
+<h2>🔥 SELECT DIAMOND PACKAGE</h2>
+<p class="desc">Choose your preferred package.</p>
+
+<div class="packages">
+<label class="package">
+<input type="radio" name="package" value="100 Diamonds">
+<div class="diamond">💎</div><strong>100 Diamonds</strong>
+</label>
+
+<label class="package">
+<input type="radio" name="package" value="310 Diamonds">
+<div class="diamond">💎</div><strong>310 Diamonds</strong>
+</label>
+
+<label class="package">
+<input type="radio" name="package" value="520 Diamonds">
+<div class="diamond">💎</div><strong>520 Diamonds</strong>
+</label>
+
+<label class="package">
+<input type="radio" name="package" value="1060 Diamonds">
+<div class="diamond">💎</div><strong>1060 Diamonds</strong>
+</label>
+
+<label class="package">
+<input type="radio" name="package" value="2180 Diamonds">
+<div class="diamond">💎</div><strong>2180 Diamonds</strong>
+</label>
+
+<label class="package">
+<input type="radio" name="package" value="5600 Diamonds">
+<div class="diamond">💎</div><strong>5600 Diamonds</strong>
+</label>
+</div>
 </div>
 
+<div class="card">
+<h2>📝 COMPLETE YOUR ORDER</h2>
+
+<form action="https://submit-form.com/YHNHQAOlL" method="POST">
+
+<input type="hidden" name="Customer_Email" id="customerEmail">
+<input type="hidden" name="Selected_Package" id="selectedPackage">
+
+<label>Free Fire Player UID</label>
+<input type="text" name="Player_UID"
+placeholder="Enter Your Player UID" required>
+
+<label>Game Nickname</label>
+<input type="text" name="Nickname"
+placeholder="Enter Your Nickname">
+
+<label>Contact Email</label>
+<input type="email" name="Contact_Email"
+id="contactEmail" placeholder="Enter Contact Email" required>
+
+<button type="submit">SUBMIT ORDER 💎</button>
+</form>
+</div>
+
+<div class="card">
+<h2>🔒 ACCOUNT SAFETY</h2>
+<p class="small">
+Independent order request service. Never share your real
+email password, game password or OTP.
+</p>
+</div>
+</section>
+</main>
+
+<footer>💎 FF DIAMOND STORE | INDEPENDENT SERVICE</footer>
+
+<script>
+const loginForm=document.getElementById("loginForm");
+
+loginForm.addEventListener("submit",function(e){
+e.preventDefault();
+
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("password").value;
+
+if(!email || !password){
+alert("Please enter email and demo password.");
+return;
+}
+
+document.getElementById("customerEmail").value=email;
+document.getElementById("contactEmail").value=email;
+
+document.getElementById("loginPage").classList.add("hidden");
+document.getElementById("shopPage").classList.remove("hidden");
+
+document.getElementById("password").value="";
+window.scrollTo({top:0,behavior:"smooth"});
+});
+
+document.querySelector("#shopPage form").addEventListener("submit",function(e){
+const selected=document.querySelector('input[name="package"]:checked');
+
+if(!selected){
+e.preventDefault();
+alert("Please select a diamond package.");
+return;
+}
+
+document.getElementById("selectedPackage").value=selected.value;
+});
+</script>
 </body>
 </html>
